@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.container {
+    background-color:rgb(241, 241, 254);
+    color: aquamarine;
+    border-radius: 10px;
+    height: 150vh;
+    width: 210vh;
+    position: absolute;
+    left: 85px;
+    top: 85px;
+    right: 85px;
+    transform: translate(-50px,-50px);
+}
+
+.main { 
+    height: 160vh;
+    width: 230vh;
+    background-color: rgb(221, 225, 242);
+}
+
+.pokemon i {
+    font-size: 25px;
+    margin: 20px;
+    color: rgb(133, 166, 203);
+}
+  #drop {
+   background-color: rgb(230, 230, 230);
+  color: #fff;
+  border: 2px solid #d2e3e0;
+  padding: 5px 5px;
+  border-radius: 8px;
+  position: absolute;
+  left: 25px;
+  top: 25px;
+ }
+
+ #drop:hover {
+    /* Creates the glow */
+  box-shadow: 0 0 10px #182d2a, 0 0 20px #416a61;
+  transition: box-shadow 0.3s ease;
+}
+
+.logo{
+    display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 300px;   
+
+}
+
+.logo img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* Crops the image to fit cleanly, like a background */
+  position: absolute;
+  top: -10px;
+}
+
+
+
+#search {
+    position: absolute;
+    left: 100px;
+    top: 200px;
+    width: 300px;
+    height: 40px;
+    border-radius: 50px;
+    display: inline-flex;     /* Keeps button inline but enables flex properties */
+  justify-content: left;  /* Centers content horizontally */
+  align-items: center;
+  background-color:white ;
+}
+
+#filter {
+    border-radius: 50px;
+    background-color:white ;
+    color:black ;
+    width:200px ;
+    height: 40px;
+    display: inline-flex;     /* Keeps button inline but enables flex properties */
+  justify-content: center;  /* Centers content horizontally */
+  align-items: center;
+  background-color:white ;
+  position: absolute;
+  right: 200px;
+  top: 200px;
+}
+
+#down {
+    border-radius: 50px;
+    background-color:white ;
+    color:black ;
+    width:100px ;
+    height: 40px;
+    display: inline-flex;     /* Keeps button inline but enables flex properties */
+  justify-content: center;  /* Centers content horizontally */
+  align-items: center;
+  background-color:white ;
+  position: absolute;
+  top: 200px;
+  right: 70px;
+
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+
+.card {
+    width: 40vh; 
+    height: 60vh;
+    margin: 0 1%;
+    background-color: white;
+    border-radius: 25px;
+    border: 2px solid goldenrod;
+}
+
+.card:hover {
+    box-shadow: 0 0 10px #182d2a, 0 0 20px #416a61;
+  transition: box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 90%;
+    height: 80%;
+    object-fit: contain;
+    position: relative;
+    top: -40px;
+    left: 10px;
+}
+
+
+.card h3 {
+    font-size: 30px;
+    color: rgb(20, 44, 74);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    bottom: 70px;
+    right: 50px;
+
+}
+
+.card p {
+  color: rgb(187, 191, 200);
+  font-size: 20px;
+  position: relative;
+  left: 20px;
+  top: 15px;
+}
+
+.toggel {
+  display: flex;
+  justify-content: space-between;
+}
+
+.toggel button {
+  background-color: #fdfdfd;
+  border: 1px solid rgb(192, 188, 188);
+  font-size: 20px;
+  border-radius: 50%;
+  padding: 8px;
+  position: relative;
+  right: 10px;
+  top: 10px;
+  color: rgb(60, 55, 55);
+}
+
+.toggel button:hover {
+    box-shadow: 0 0 10px #bceae3, 0 0 20px #a5cac2;
+  transition: box-shadow 0.1s ease;
+}
+
+.toggel-btn {
+  height: 30px;
+  width: 100px;
+  border-radius: 25px;
+  position: relative;
+  bottom: 50px;
+  left: 15px;
+  border: none;
+}
+
+.toggel-arow {
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  position: relative;
+  left: 90px;
+  bottom: 50px;
+}
+
+.links{
+  display: flex;
+  justify-content: center;
+}
+
+.links-card {
+    width: 250px; 
+    margin-left: 5px;
+    height: 80px;
+     background-color: #fdfafa; 
+  color: #5360f4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 0.5px 0.5px rgba(0, 255, 255, 0.75);
+  transition: box-shadow 0.3s ease;
+  display: flex;
+}
+
+#link-logo{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  object-fit: cover;
+  padding: 7px;
+  position: relative;
+  right: 10px;
+  bottom: 7px;
+  background-color: rgb(232, 235, 252);
+}
+
+#link-info p{
+font-size: 15px;
+}
+
+#link-info {
+  position: relative;
+  bottom: 10px;
+}
+
+
+.copyright {
+  height: 70px;
+  width: auto;
+  font-size: 20px;
+  background-color: rgb(237, 239, 254);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(183, 187, 203);
+
+}
